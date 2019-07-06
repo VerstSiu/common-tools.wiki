@@ -1,4 +1,4 @@
 # Common Tools
 
-* [base-tools](BaseTools.md)
-* [jackson-tools](JacksonTools.md)
+* [base-tools](BaseTools)
+* [jackson-tools](JacksonTools)
